@@ -1,0 +1,52 @@
+[
+  {
+    "fullName": "Harry Potter",
+    "hogwartsHouse": "Gryffindor",
+    "imageId": "harry"
+  },
+  {
+    "fullName": "Hermione Granger",
+    "hogwartsHouse": "Gryffindor",
+    "imageId": "hermione"
+  },
+  {
+    "fullName": "Ron Weasley",
+    "hogwartsHouse": "Gryffindor",
+    "imageId": "ron"
+  },
+  {
+    "fullName": "Albus Dumbledore",
+    "hogwartsHouse": "Gryffindor",
+    "imageId": "dumbledore"
+  },
+  {
+    "fullName": "Severus Snape",
+    "hogwartsHouse": "Slytherin",
+    "imageId": "snape"
+  },
+  {
+    "fullName": "Draco Malfoy",
+    "hogwartsHouse": "Slytherin",
+    "imageId": "draco"
+  },
+  {
+    "fullName": "Rubeus Hagrid",
+    "hogwartsHouse": "Gryffindor",
+    "imageId": "hagrid"
+  },
+  {
+    "fullName": "Remus Lupin",
+    "hogwartsHouse": "Gryffindor",
+    "imageId": "lupin"
+  },
+  {
+    "fullName": "Luna Lovegood",
+    "hogwartsHouse": "Ravenclaw",
+    "imageId": "luna"
+  },
+  {
+    "fullName": "Cedric Diggory",
+    "hogwartsHouse": "Hufflepuff",
+    "imageId": "cedric"
+  }
+]
